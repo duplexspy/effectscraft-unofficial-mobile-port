@@ -10,46 +10,56 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/latest"><img src="https://img.shields.io/badge/Release-v0.23.1--pocket-blue?style=for-the-badge&logo=android" alt="Release"></a>
-  <img src="https://img.shields.io/badge/Platform-Android%208.0%2B-green?style=for-the-badge&logo=android" alt="Android">
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket"><img src="https://img.shields.io/badge/Release-v0.26.0--pocket-blue?style=for-the-badge&logo=android" alt="Release"></a>
+  <img src="https://img.shields.io/badge/Platform-Android%209.0%2B-green?style=for-the-badge&logo=android" alt="Android">
   <img src="https://img.shields.io/badge/Port%20By-duplexspy-purple?style=for-the-badge" alt="duplexspy">
   <img src="https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-orange?style=for-the-badge" alt="License">
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/xyTRSa9SK"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://t.me/+hAhK5AnoAvI3Y2U1"><img src="https://img.shields.io/badge/Telegram-Join%20Chat-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen" alt="Total Lifetime Downloads"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.0-pocket/total?style=for-the-badge&label=v0.26.0%20Downloads&color=007ec6" alt="v0.26.0 Downloads"></a>
+</p>
+
+<p align="center">
+  <a href="https://discord.gg/4HdPTaREf"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://t.me/effectcraftport"><img src="https://img.shields.io/badge/Telegram-Join%20Chat-24A1DE?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 </p>
 
 ---
 
-## 📱 About EffectCraft Pocket (v0.23.1)
+## 📱 About EffectCraft Pocket (v0.26.0)
 
-**EffectCraft Pocket** is the unofficial Android mobile port of EffectCraft created by **@duplexspy**. It brings desktop-class motion graphics, timeline animations, 308 effects, and visual compositing directly to Android smartphones and tablets with a fully adapted mobile interface, touchscreen controls, virtual keyboard, and custom DPI controls.
+**EffectCraft Pocket** is the unofficial Android mobile port of EffectCraft created by **@duplexspy**. It brings desktop-class motion graphics, timeline animations, layer styles, expressions, 3D cameras and lights, and compositing directly to Android smartphones and tablets with native **Full Laptop Keyboard**, **Floating Virtual Mouse**, and **Live DPI Override** controls.
 
-### 🌟 What's New in v0.23.1-pocket:
-* **Core Engine Upgraded to EffectCraft v0.23.1**:
-  * 308 built-in effects, expression engine, layer styles, 3D cameras and lights, Lottie import/export.
-* **Chiclet Virtual Keyboard**:
-  * Floating draggable button for quick show/hide.
-  * **Quick VFX Action Bar**: Latching modifiers (`Ctrl`, `Alt`, `Shift`), `Space` (Tap for Play/Pause, **Hold to Pan** canvas), `Undo`, `Redo`, `Delete`, `Escape`, `Enter`, `Tab`.
-  * **VFX Tools**: Quick access to Selection (`V`), Hand (`H`), Zoom (`Z`), Text (`T`), Pen (`G`), and Pan Behind (`Y`).
-  * **Timeline Navigation**: Previous/Next Keyframe (`J`/`K`), and Nudge D-Pad (`▲`, `▼`, `◀`, `▶` with 10px Shift nudge).
-  * **Full Virtual QWERTY Keyboard**: Slide-up on-screen touch keyboard.
-  * **Native Soft Keyboard (IME) Summoner**: Dedicated text input bar with direct Android soft keyboard integration.
-* **DPI & Minimum Width Settings**:
-  * Preset buttons: Phone (480 dp), Phablet (720 dp), Tablet (960 dp), Desktop HD (1080 dp), Studio Pro (1280 dp), UltraWide (1440 dp).
-  * Continuous Minimum Width slider (360 dp to 1920 dp) and UI Scale / Density Zoom (50% to 200%).
-  * Persistent settings saved across launches via `localStorage` and `SharedPreferences`.
-* **100% CPU & GPU Unrestricted Performance**:
-  * Hardware acceleration via `android:hardwareAccelerated="true"` and `View.LAYER_TYPE_HARDWARE`.
-  * Sustained Performance Mode (`setSustainedPerformanceMode(true)`) locking CPU & GPU clocks to prevent thermal downclocking.
-  * Keep Screen On and WakeLock preventing sleep during heavy renders.
-  * Multi-threaded parallel Web Workers across all device CPU cores (`navigator.hardwareConcurrency`).
-  * Embedded local HTTP server (`127.0.0.1`) with COOP/COEP headers unlocking `SharedArrayBuffer`.
-  * Request Battery Optimization Exemption for background rendering.
-* **Updated App Logo**: Fresh custom icon by duplexspy.
+### 🌟 What's New in v0.26.0-pocket:
+* **Full Laptop Keyboard Overlay (`KeyboardOp`)**:
+  * 6-row laptop keyboard (`Laptop` default + toggleable compact `Bar`): `Esc`, `F1`–`F12`, `Ins`, `Del`, number & symbol row, full `QWERTY` layout, `Caps Lock`, `Enter`, wide `Space`, and navigation cluster (`Home`, `End`, `PgUp`, `PgDn`, arrow keys).
+  * One-tap sticky & long-press-locked modifiers (`Ctrl`, `Shift`, `Alt`, `Win`), hold-to-repeat keys, opacity/scale sliders, and Android soft keyboard (**IME**) trigger.
+  * Custom Shortcut Macro bar (`Play`, `Undo`, `Redo`, `Copy`, `Paste`, `Save`) plus custom `+Key` macro builder.
+* **Floating Virtual Mouse & Touchpad (`VirtualMouse`)**:
+  * Non-touchable crisp vector cursor with live state feedback (left/grab vs right button tint).
+  * Interactive touchpad supporting 1-finger move/tap (`LMB`), **Double-Tap & Drag** (`Grab`), 2-finger tap (`RMB`), and 2-finger scroll, plus toggleable **FullPad** full-screen mode.
+  * Dedicated mouse button strip (`L`, sticky `Grab`, `R`, `M`, wheel `▲`/`▼`) with adjustable pointer sensitivity and cursor size.
+* **Live DPI Setting**:
+  * Native `AConfiguration_getDensity` override with **Apply DPI Live** & **Apply & Recreate**, presets (`Auto`, `120`–`640`), continuous slider (`72`–`720`), and exact numeric input.
+  * Mod hub & input overlays scale independently via system density so controls remain crisp at any canvas DPI.
+* **Native Looper Input Hook Engine (`libeffectcraft_mod.so`)**:
+  * Direct ELF GOT/PLT + `dlsym` input & density hooks over `EffectCraft` native activity (`arm64-v8a`, Android 9.0+), with live hook diagnostics and startup **@duplexspy** attribution window.
 
+### 📊 Total Lifetime Downloads (All Releases)
+
+<p>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=All%20Releases%20Total&color=brightgreen" alt="All Releases Lifetime Downloads"></a>
+</p>
+
+| Version | Release Tag | Package | Total Downloads |
+| :--- | :--- | :--- | :--- |
+| **v0.26.0 (Latest)** | [`v0.26.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket) | [`effectcraft-pocket-v0.26.0.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.26.0-pocket/effectcraft-pocket-v0.26.0.apk) | ![v0.26.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.0-pocket/total?style=flat-square&color=blue&label=downloads) |
+| **v0.24.1** | [`V24`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/V24) | [`effectcraft-0.24.1.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/V24/effectcraft-0.24.1.apk) | ![v0.24.1 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/V24/total?style=flat-square&color=blue&label=downloads) |
+| **v0.9.0** | [`v0.9.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.9.0-pocket) | [`effectcraft-pocket-v0.9.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.9.0-pocket/effectcraft-pocket-v0.9.apk) | ![v0.9.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.9.0-pocket/total?style=flat-square&color=blue&label=downloads) |
+| **v0.6.0** | [`v0.6.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.6.0-pocket) | [`effectcraft-pocket.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.6.0-pocket/effectcraft-pocket.apk) | ![v0.6.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.6.0-pocket/total?style=flat-square&color=blue&label=downloads) |
+| **Lifetime Total (Every Release)** | All Tags | Combined Releases | ![Total lifetime downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=flat-square&color=brightgreen&label=total) |
 ---
 
 <p align="center">
