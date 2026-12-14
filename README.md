@@ -10,15 +10,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket"><img src="https://img.shields.io/badge/Release-v0.26.0--pocket-blue?style=for-the-badge&logo=android" alt="Release"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/latest"><img src="https://img.shields.io/github/v/release/duplexspy/effectscraft-unofficial-mobile-port?style=for-the-badge&logo=android&label=Release&color=blue&cacheSeconds=300" alt="Latest Release"></a>
   <img src="https://img.shields.io/badge/Platform-Android%209.0%2B-green?style=for-the-badge&logo=android" alt="Android">
   <img src="https://img.shields.io/badge/Port%20By-duplexspy-purple?style=for-the-badge" alt="duplexspy">
   <img src="https://img.shields.io/badge/License-MIT%20%2F%20Apache--2.0-orange?style=for-the-badge" alt="License">
 </p>
 
 <p align="center">
-  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen" alt="Total Lifetime Downloads"></a>
-  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.0-pocket/total?style=for-the-badge&label=v0.26.0%20Downloads&color=007ec6" alt="v0.26.0 Downloads"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=Total%20Downloads&color=brightgreen&cacheSeconds=300" alt="Total Lifetime Downloads"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/latest"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/latest/total?style=for-the-badge&label=Latest%20Downloads&color=007ec6&cacheSeconds=300" alt="Latest Release Downloads"></a>
 </p>
 
 <p align="center">
@@ -28,11 +28,19 @@
 
 ---
 
-## 📱 About EffectCraft Pocket (v0.26.0)
+## 📱 About EffectCraft Pocket
 
 **EffectCraft Pocket** is the unofficial Android mobile port of EffectCraft created by **@duplexspy**. It brings desktop-class motion graphics, timeline animations, layer styles, expressions, 3D cameras and lights, and compositing directly to Android smartphones and tablets with native **Full Laptop Keyboard**, **Floating Virtual Mouse**, and **Live DPI Override** controls.
 
-### 🌟 What's New in v0.26.0-pocket:
+### 🌟 What's New in v0.26.1-pocket:
+* **In-App Mod Update Checker**:
+  * Automatically checks GitHub Releases for newer mod updates (and supports manual checks in `MOD -> DPI -> Check for Mod Updates`), prompting with release notes & APK size and downloading only with your permission.
+* **Draggable & Extendable Panels**:
+  * Drag the **Keyboard Op**, **Virtual Mouse**, and **MOD** hub panels anywhere on screen, and use the bottom-right **`◢`** resize handle on Keyboard & Mouse panels to freely extend or shrink them (saved automatically, with **Reset Panel Positions & Sizes** in Settings).
+* **Mod Launcher Badge**:
+  * Added subtle top-left `P` badge on the app launcher icon.
+
+### ✨ Core Features (v0.26.0-pocket):
 * **Full Laptop Keyboard Overlay (`KeyboardOp`)**:
   * 6-row laptop keyboard (`Laptop` default + toggleable compact `Bar`): `Esc`, `F1`–`F12`, `Ins`, `Del`, number & symbol row, full `QWERTY` layout, `Caps Lock`, `Enter`, wide `Space`, and navigation cluster (`Home`, `End`, `PgUp`, `PgDn`, arrow keys).
   * One-tap sticky & long-press-locked modifiers (`Ctrl`, `Shift`, `Alt`, `Win`), hold-to-repeat keys, opacity/scale sliders, and Android soft keyboard (**IME**) trigger.
@@ -50,16 +58,18 @@
 ### 📊 Total Lifetime Downloads (All Releases)
 
 <p>
-  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=All%20Releases%20Total&color=brightgreen" alt="All Releases Lifetime Downloads"></a>
+  <a href="https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases"><img src="https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=for-the-badge&logo=github&label=All%20Releases%20Total&color=brightgreen&cacheSeconds=300" alt="All Releases Lifetime Downloads"></a>
 </p>
 
 | Version | Release Tag | Package | Total Downloads |
 | :--- | :--- | :--- | :--- |
-| **v0.26.0 (Latest)** | [`v0.26.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket) | [`effectcraft-pocket-v0.26.0.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.26.0-pocket/effectcraft-pocket-v0.26.0.apk) | ![v0.26.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.0-pocket/total?style=flat-square&color=blue&label=downloads) |
+| **Latest (Auto-Redirect)** | [`releases/latest`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/latest) | [Open Latest Release](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/latest) | ![Latest downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/latest/total?style=flat-square&color=007ec6&label=latest&cacheSeconds=300) |
+| **v0.26.1** | [`v0.26.1-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.1-pocket) | [`effectcraft-pocket-v0.26.1.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.26.1-pocket/effectcraft-pocket-v0.26.1.apk) | ![v0.26.1 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.1-pocket/total?style=flat-square&color=blue&label=downloads&cacheSeconds=300) |
+| **v0.26.0** | [`v0.26.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.26.0-pocket) | [`effectcraft-pocket-v0.26.0.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.26.0-pocket/effectcraft-pocket-v0.26.0.apk) | ![v0.26.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.26.0-pocket/total?style=flat-square&color=blue&label=downloads&cacheSeconds=300) |
 | **v0.24.1** | [`V24`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/V24) | [`effectcraft-0.24.1.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/V24/effectcraft-0.24.1.apk) | ![v0.24.1 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/V24/total?style=flat-square&color=blue&label=downloads) |
 | **v0.9.0** | [`v0.9.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.9.0-pocket) | [`effectcraft-pocket-v0.9.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.9.0-pocket/effectcraft-pocket-v0.9.apk) | ![v0.9.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.9.0-pocket/total?style=flat-square&color=blue&label=downloads) |
 | **v0.6.0** | [`v0.6.0-pocket`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/tag/v0.6.0-pocket) | [`effectcraft-pocket.apk`](https://github.com/duplexspy/effectscraft-unofficial-mobile-port/releases/download/v0.6.0-pocket/effectcraft-pocket.apk) | ![v0.6.0 downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/v0.6.0-pocket/total?style=flat-square&color=blue&label=downloads) |
-| **Lifetime Total (Every Release)** | All Tags | Combined Releases | ![Total lifetime downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=flat-square&color=brightgreen&label=total) |
+| **Lifetime Total (Every Release)** | All Tags | Combined Releases | ![Total lifetime downloads](https://img.shields.io/github/downloads/duplexspy/effectscraft-unofficial-mobile-port/total?style=flat-square&color=brightgreen&label=total&cacheSeconds=300) |
 ---
 
 <p align="center">
