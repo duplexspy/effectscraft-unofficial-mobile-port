@@ -68,7 +68,7 @@ gif = "0.14"
 proptest = "1"
 
 # scripting (expressions)
-boa_engine = { version = "0.22", default-features = false }
+boa_engine = { version = "0.22", default-features = false, features = ["jsvalue-enum"] }
 # WebAssembly effect plug-ins (sandboxed interpreter; MIT/Apache-2.0, pure Rust)
 wasmi = { version = "2", default-features = false, features = ["std", "validate", "wat", "deterministic", "portable-dispatch"] }
 

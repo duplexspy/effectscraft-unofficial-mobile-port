@@ -219,7 +219,7 @@ impl Worker {
     fn new() -> std::io::Result<Self> {
         let shared = Arc::new(Shared::default());
         let work = shared.clone();
-        std::thread::Builder::new().name("ec-expression-diagnostics".into()).spawn(move || {
+        std::thread::Builder::new().name("ec-expression-diagnostics".into()).stack_size(8 * 1024 * 1024).spawn(move || {
             loop {
                 let request = {
                     let mut pending = work.pending.lock().unwrap_or_else(PoisonError::into_inner);
