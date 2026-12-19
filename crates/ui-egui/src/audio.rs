@@ -257,7 +257,7 @@ impl AudioPlayback {
 
     /// The comp sample index audible now.
     pub fn clock(&self) -> i64 {
-        clock_sample(&self.span, self.feed.consumed(), self.device.latency_frames())
+        clock_sample(&self.span, self.feed.consumed(), self.device.latency_frames().min(self.rate as u64))
     }
 
     pub fn finished(&self) -> bool {

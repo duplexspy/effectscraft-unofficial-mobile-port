@@ -91,6 +91,8 @@ fn run<T: SizedSample + FromSample<f32>>(
     let (left, right) = if map.0 < ch && map.1 < ch { map } else { (0, 1) };
     let rate = cfg.sample_rate.0 as f64;
     let mut stereo: Vec<f32> = Vec::new();
+    let mut last_valid_dev_frames: u64 = 0;
+    let mut warned_bad_ts = false;
     dev.build_output_stream(
         cfg,
         move |out: &mut [T], info: &cpal::OutputCallbackInfo| {
@@ -115,7 +117,13 @@ fn run<T: SizedSample + FromSample<f32>>(
             // Frames between "handed over" and "audible": device latency plus this buffer.
             let ts = info.timestamp();
             let dev_lat = ts.playback.duration_since(&ts.callback).map(|d| d.as_secs_f64()).unwrap_or(0.0);
-            latency.store((dev_lat * rate) as u64 + frames as u64, Ordering::Relaxed);
+            let (lat_frames, bad_ts) = sanitize_output_latency_frames(
+                dev_lat, rate, frames, &mut last_valid_dev_frames);
+            if bad_ts && !warned_bad_ts {
+                warned_bad_ts = true;
+                log::warn!("audio output: ignoring invalid output timestamp latency ({dev_lat:.3}s); fallback={lat_frames} frames");
+            }
+            latency.store(lat_frames, Ordering::Relaxed);
         },
         |e| log::warn!("audio output: {e}"),
         None,
@@ -132,6 +140,7 @@ impl AudioDevice for CpalOut {
         self.stop();
         let (stop_tx, stop_rx) = mpsc::channel::<()>();
         let (ready_tx, ready_rx) = mpsc::channel::<Result<(), String>>();
+        self.latency.store(0, Ordering::Relaxed);
         let latency = self.latency.clone();
         let rate = self.rate;
         let name = self.out.device.clone();
@@ -216,6 +225,28 @@ impl AudioDevice for CpalOut {
 impl Drop for CpalOut {
     fn drop(&mut self) {
         self.stop();
+    }
+}
+
+
+const MAX_PLAUSIBLE_OUTPUT_LATENCY_SECS: f64 = 0.5;
+
+fn sanitize_output_latency_frames(
+    dev_lat_secs: f64,
+    rate: f64,
+    callback_frames: usize,
+    last_valid_dev_frames: &mut u64,
+) -> (u64, bool) {
+    let buf_frames = callback_frames as u64;
+    if dev_lat_secs.is_finite()
+        && dev_lat_secs >= 0.0
+        && dev_lat_secs <= MAX_PLAUSIBLE_OUTPUT_LATENCY_SECS
+    {
+        let dev_frames = (dev_lat_secs * rate).round() as u64;
+        *last_valid_dev_frames = dev_frames;
+        (dev_frames.saturating_add(buf_frames), false)
+    } else {
+        ((*last_valid_dev_frames).saturating_add(buf_frames), true)
     }
 }
 
